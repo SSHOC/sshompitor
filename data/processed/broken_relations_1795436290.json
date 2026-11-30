@@ -1,0 +1,211 @@
+[
+  {
+    "source_id": "8WV2FH",
+    "source_label": "European Social Survey as a service",
+    "source_category": "tool-or-service",
+    "relation": "is-related-to",
+    "relation_label": "Is related to",
+    "target_id": "1wrJdz",
+    "target_label": "Web Panel Sample Service (WPSS)",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "51oAZT",
+    "source_label": "WebLicht",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "8aKugO",
+    "target_label": "WebLicht POSTags Lemmas DE",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "51oAZT",
+    "source_label": "WebLicht",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "MIO0FS",
+    "target_label": "WebLicht POSTags Lemmas IT",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "51oAZT",
+    "source_label": "WebLicht",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "Ou130i",
+    "target_label": "WebLicht NamedEntities EN",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "nMF4rm",
+    "source_label": "NameTag",
+    "source_category": "tool-or-service",
+    "relation": "is-related-to",
+    "relation_label": "Is related to",
+    "target_id": "QJZW1l",
+    "target_label": "Named entity recognition",
+    "target_category": "step",
+    "via_step": false
+  },
+  {
+    "source_id": "51oAZT",
+    "source_label": "WebLicht",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "UVKako",
+    "target_label": "WebLicht POSTags Lemmas EN",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "51oAZT",
+    "source_label": "WebLicht",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "Z5BlVB",
+    "target_label": "WebLicht POSTags Lemmas FR",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "51oAZT",
+    "source_label": "WebLicht",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "cGWhKh",
+    "target_label": "WebLicht NamedEntities SL",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "zvKtn3",
+    "source_label": "Språkbanken",
+    "source_category": "tool-or-service",
+    "relation": "is-related-to",
+    "relation_label": "Is related to",
+    "target_id": "ee1iBh",
+    "target_label": "DN 1987",
+    "target_category": "dataset",
+    "via_step": false
+  },
+  {
+    "source_id": "23m9rr",
+    "source_label": "Straight Talk! Automatic Recognition of Direct Speech in Nineteenth-Century French Novels",
+    "source_category": "publication",
+    "relation": "mentions",
+    "relation_label": "Mentions",
+    "target_id": "eehYL2",
+    "target_label": "Weka (Waikato Environment for Knowledge Analysis)",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "ACFeFm",
+    "source_label": "WebSty - an Open Web-based System for Exploring Stylometric Structures in Document Collections",
+    "source_category": "publication",
+    "relation": "mentions",
+    "relation_label": "Mentions",
+    "target_id": "eehYL2",
+    "target_label": "Weka (Waikato Environment for Knowledge Analysis)",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "ht5aRd",
+    "source_label": "ARLO (Adaptive Recognition with Layered Optimization) - a Prototype for High Performance Analysis of Sound Collections in the Humanities",
+    "source_category": "publication",
+    "relation": "mentions",
+    "relation_label": "Mentions",
+    "target_id": "eehYL2",
+    "target_label": "Weka (Waikato Environment for Knowledge Analysis)",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "QyJhVQ",
+    "source_label": "Morfeusz 2",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "f1qFIg",
+    "target_label": "WebSty",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "Sf46IH",
+    "source_label": "Liner2",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "f1qFIg",
+    "target_label": "WebSty",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "rzsVyR",
+    "source_label": "Literary Exploration Machine. New Tool for Distant Readers of Polish Literature.",
+    "source_category": "publication",
+    "relation": "mentions",
+    "relation_label": "Mentions",
+    "target_id": "f1qFIg",
+    "target_label": "WebSty",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "51oAZT",
+    "source_label": "WebLicht",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "rBPdXP",
+    "target_label": "WebLicht Tokenization TUR",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "51oAZT",
+    "source_label": "WebLicht",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "vayHx6",
+    "target_label": "WebLicht Morphology EN",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "51oAZT",
+    "source_label": "WebLicht",
+    "source_category": "tool-or-service",
+    "relation": "is-extended-by",
+    "relation_label": "Is extended by",
+    "target_id": "yxZvbH",
+    "target_label": "WebLicht NamedEntities DE",
+    "target_category": "tool-or-service",
+    "via_step": false
+  },
+  {
+    "source_id": "mMv8Cl",
+    "source_label": "German Named Entity Recognizer",
+    "source_category": "tool-or-service",
+    "relation": "is-related-to",
+    "relation_label": "Is related to",
+    "target_id": "yxZvbH",
+    "target_label": "WebLicht NamedEntities DE",
+    "target_category": "tool-or-service",
+    "via_step": false
+  }
+]
