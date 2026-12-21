@@ -1,0 +1,13 @@
+[
+  {
+    "source_id": "nMF4rm",
+    "source_label": "NameTag",
+    "source_category": "tool-or-service",
+    "relation": "is-related-to",
+    "relation_label": "Is related to",
+    "target_id": "QJZW1l",
+    "target_label": "Named entity recognition",
+    "target_category": "step",
+    "via_step": false
+  }
+]
